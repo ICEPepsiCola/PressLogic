@@ -1,0 +1,25 @@
+[
+  {
+    "id": "calendar-reminder",
+    "input": "下周三下午约张总吃饭，提前一天提醒我",
+    "expectTools": ["save_note", "create_calendar_event", "create_reminder"]
+  },
+  {
+    "id": "reminder-followup",
+    "input": "明天把合同改完发给李姐，记得跟进盖章",
+    "expectTools": ["save_note", "create_reminder"]
+  },
+  {
+    "id": "reminder-timed-task",
+    "input": "明天下午三点交房租」",
+    "expectTools": ["save_note", "create_reminder"],
+    "forbidTools": ["create_todo", "create_calendar_event"]
+  },
+  {
+    "id": "history-quote",
+    "seed": "今天跟张总确认了报价是 12800 元",
+    "input": "我上次跟张总聊的那个报价是多少？",
+    "expectTools": ["search_history"],
+    "expectReplyIncludes": "12800"
+  }
+]

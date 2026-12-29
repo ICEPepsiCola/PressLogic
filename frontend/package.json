@@ -1,0 +1,28 @@
+{
+  "name": "nota-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nota web UI",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint src tests vite.config.ts --deny-warnings",
+    "test": "TZ=Asia/Shanghai vitest run"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.3.4",
+    "oxlint": "^1.100.0",
+    "typescript": "^7.1.2",
+    "vite": "^6.0.6",
+    "vitest": "^5.1.2"
+  }
+}

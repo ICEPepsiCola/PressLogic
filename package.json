@@ -1,0 +1,20 @@
+{
+  "name": "nota",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nota MVP: voice/text notes processed by a tool-calling AI agent",
+  "scripts": {
+    "dev": "pnpm --parallel --filter nota-frontend --filter nota-backend dev",
+    "build": "pnpm --filter nota-frontend build",
+    "lint": "pnpm --filter nota-frontend lint",
+    "typecheck": "pnpm --filter nota-frontend typecheck",
+    "start": "pnpm --filter nota-backend start",
+    "test": "pnpm --filter nota-frontend test && pnpm --filter nota-backend test",
+    "prove:quota": "pnpm --filter nota-backend prove:quota",
+    "eval": "pnpm --filter nota-backend eval"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@9.15.0+sha512.76e2379760a4328ec4415815bcd6628dee727af3779aaa4c914e3944156c4299921a89f976381ee107d41f12cfa4b66681ca9c718f0668fa0831ed4c6d8ba56c"
+}
